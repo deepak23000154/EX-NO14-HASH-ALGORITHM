@@ -75,7 +75,8 @@ return 0;
 ## Output:
 
 
-<img width="1911" height="1095" alt="Screenshot 2026-12-04 101952" src="https://github.com/user-attachments/assets/26cb1222-c5d1-463a-accc-3134e9b22c61" />
+<img width="852" height="162" alt="image" src="https://github.com/user-attachments/assets/d60e2baa-3be1-43a0-b094-9e23ad4cd3ad" />
+
 
 ## Result:
 The program is executed successfully.
