@@ -1,6 +1,6 @@
 # EX-NO14-HASH-ALGORITHM
-# Name: Abhishek kannan M
-# Reg no: 212224040007
+# Name: DEEPAK
+# Reg no: 212223040031
 
 
 
